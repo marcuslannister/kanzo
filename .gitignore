@@ -3,3 +3,6 @@
 # macOS metadata (AppleDouble files appear on exFAT drives)
 ._*
 .DS_Store
+
+# CodeGraph index (local to each machine)
+/.codegraph
