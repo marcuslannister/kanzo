@@ -8,3 +8,6 @@
 /data
 /.env
 /secrets
+
+# CodeGraph index (local to each machine)
+/.codegraph
